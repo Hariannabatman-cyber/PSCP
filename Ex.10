@@ -1,0 +1,70 @@
+==================================
+ RAILWAY MANAGEMENT SYSTEM
+==================================
+1. Admin (Train Management)
+2. User (Check Timing & Cost)
+3. Exit
+Enter choice: 1
+Enter admin password: admin123
+===== ADMIN MENU =====
+1. Add new train
+2. Update train timing
+3. Update ticket cost
+4. Delete train
+5. View all trains
+6. Back
+Enter choice: 1
+Train number : 12951
+Train name : Mumbai Rajdhani
+Source station : Mumbai
+Destination station : Delhi
+Departure (HH:MM) : 6:25
+Arrival (HH:MM) : 14:10
+Ticket cost (Rs) : 2815
+Train added successfully!
+===== ADMIN MENU =====
+1. Add new train
+2. Update train timing
+3. Update ticket cost
+4. Delete train
+5. View all trains
+6. Back
+Enter choice: 6
+==================================
+ RAILWAY MANAGEMENT SYSTEM
+==================================
+1. Admin (Train Management)
+2. User (Check Timing & Cost)
+3. Exit
+Enter choice: 2
+===== USER MENU =====
+1. View all trains (timings & cost)
+2. Check by train number
+3. Search by route (From - To)
+4. Back
+Enter choice: 1 Train No Name From To Departs Arrives Cost(Rs)
+12951 Mumbai Rajdhani Mumbai Delhi 06:25 14:10 2815.00
+===== USER MENU =====
+1. View all trains (timings & cost)
+2. Check by train number
+3. Search by route (From - To)
+4. Back
+Enter choice: 3
+From station : Mumbai
+To station : Delhi
+Train No Name From To Departs Arrives Cost(Rs)
+12951 Mumbai Rajdhani Mumbai Delhi 06:25 14:10 2815.00
+===== USER MENU =====
+1. View all trains (timings & cost)
+2. Check by train number
+3. Search by route (From - To)
+4. Back
+Enter choice: 4
+==================================
+ RAILWAY MANAGEMENT SYSTEM
+==================================
+1. Admin (Train Management)
+2. User (Check Timing & Cost)
+3. Exit
+Enter choice: 3
+Thank you!
